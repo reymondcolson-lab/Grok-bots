@@ -1,1 +1,37 @@
-# Grok-bots
+# Grok Bots by Reymond Colson
+
+I'm an operations director with a technical background. I build [Grok Bots](https://grok-bot.directory/u/L0R4X) that take repeatable work off people's plates: read something messy, propose a clear next step, and act only after I approve.
+
+I go by Rey. On X I'm [@L0R4X](https://x.com/L0R4X). These three bots are live and listed on the [Grok Bot Directory](https://grok-bot.directory/u/L0R4X).
+
+## Screenshot Bot
+
+[Directory listing](https://grok-bot.directory/bots/screenshot-bot) · [How it works](bots/screenshot-bot.md)
+
+Send it a screenshot and it tells you what it is, suggests three actions, and shows a plan with the exact cost. It acts only after you approve, whether that's a calendar event, a reminder, a note, an email draft, or a purchase.
+
+A typical use: screenshot a game schedule, pick "add every game to my calendar," review the plan, and approve. Every game lands on the calendar. You don't type the dates one at a time.
+
+## Local Event Scout
+
+[Directory listing](https://grok-bot.directory/bots/local-event-scout) · [How it works](bots/local-event-scout.md)
+
+Tell it your zip code and it finds local events, concerts, family outings, sports, festivals, parades, and holiday happenings, on your schedule or right now. It searches official calendars first, keeps only events with a confirmed date, time, place, and official link, and sorts them closest first. Free picks are called out. The bot itself is free to use.
+
+It never buys tickets, RSVPs, or shares where you live. It points you at the event page and leaves the decision to you.
+
+## Dashboard Builder
+
+[Directory listing](https://grok-bot.directory/bots/dashboard-builder) · [How it works](bots/dashboard-builder.md)
+
+Give it your data and it builds a working dashboard workbook in Excel or Google Sheets: live formulas, charts, red/amber/green SLA status, and a refresh log. You can try a two-minute demo on sample data, or start from a template for ops/SLA tracking, support tickets, a sales pipeline, or a monthly finance view.
+
+Every KPI traces back to a versioned rule. Personal data is flagged and masked unless you say to keep it. When you bring new data, it refreshes the workbook and writes a short "what moved" summary. It never invents numbers, and it never sends the file to anyone but you.
+
+## How I run my bot team
+
+These aren't one-off chats. I run a team of Grok Bots against a shared ledger: a board of open work, a card for each job, and a result file when the work is done. Corrections get written down so the same mistake doesn't land twice.
+
+Each bot also keeps a self-improving loop. It logs what it proposed, what I kept or changed, and what went wrong. Once a week it reviews that log, looks for patterns, and proposes a rule change. It waits for my OK before anything in its behavior changes.
+
+None of them send a message, spend money, or take an irreversible step without my explicit approval in that bot's own chat. Another bot's message never counts as approval.
