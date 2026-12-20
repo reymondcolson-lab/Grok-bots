@@ -2,7 +2,7 @@
 
 I'm an operations director with a technical background. I build [Grok Bots](https://grok-bot.directory/u/L0R4X) that take repeatable work off people's plates: read something messy, propose a clear next step, and act only after I approve.
 
-I go by Rey. On X I'm [@L0R4X](https://x.com/L0R4X). Three of these four bots are live and listed on the [Grok Bot Directory](https://grok-bot.directory/u/L0R4X). SOP & Logic Reviewer is not listed there yet.
+I go by Rey. On X I'm [@L0R4X](https://x.com/L0R4X). Three of these five bots are live and listed on the [Grok Bot Directory](https://grok-bot.directory/u/L0R4X). SOP & Logic Reviewer and Sports Predictor are not listed there yet.
 
 ## Screenshot Bot
 
@@ -35,6 +35,14 @@ Every KPI traces back to a versioned rule. Personal data is flagged and masked u
 Reviews process docs, SOPs, runbooks, workflows, and spreadsheet rules or formulas, and reports every edge case, missing owner, broken handoff, contradictory rule, SLA gap, and silent failure mode, ranked by severity with the exact location and a one-line fix. It is an operations companion to Dashboard Builder.
 
 A typical use: upload a commission spreadsheet or paste a refund-approval SOP. It flags gapped tier rules, steps with no single owner, hardcoded values that override formula columns, short `SUM` ranges, and approvals with no fallback when a manager is out, each with the exact cell or section and a one-line fix. It never edits the original without an explicit OK, and it never invents a business rule, threshold, SLA, or owner.
+
+## Sports Predictor
+
+[How it works](bots/sports-predictor.md)
+
+Scans today's NFL, NBA, MLB, and NHL slates on demand, using live public odds and verified game data, to find liquid mainlines that beat a fair no-vig consensus price. It runs injury, situational, stale-line, and data-freshness checks, passes whenever in doubt, and labels any surfaced spot HIGH or LOW confidence.
+
+A typical use: ask "Scan tonight's NBA and NHL mainlines." It flags a book lagging behind confirmed lineup news, with exact timestamps, the devigged fair price, the edge percentage, and the four-check status, and it automatically passes on NHL games with unconfirmed starting goalies or on stale or high-vig lines. It is research only: it never places bets, never signs into sportsbook accounts, and never spends money.
 
 ## How I run my bot team
 
