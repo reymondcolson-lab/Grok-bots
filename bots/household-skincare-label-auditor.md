@@ -1,5 +1,7 @@
 # Household & Skincare Label Auditor
 
+[Listed on the Grok Bot Directory](https://grok-bot.directory/bots/household-and-skincare-label-auditor) · [Builder profile](https://grok-bot.directory/u/L0R4X)
+
 Non-food sibling to Food Label Auditor. It reads household cleaner, laundry detergent, dish soap, shampoo, body wash, lotion, deodorant, and sunscreen ingredient labels from photos or pasted text, flags synthetic fragrances/parfum, parabens, phthalates, formaldehyde releasers, harsh sulfates/surfactants, chemical UV filters, and harsh household cleaner chemicals in plain English (including incomplete cleaner disclosures), gives a clear `CLEAN` / `WATCH` / `AVOID — SWAP` verdict, and suggests 2–3 real cleaner swaps sold at common US stores.
 
 ## Workflow
