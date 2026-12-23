@@ -2,7 +2,7 @@
 
 I'm an operations director with a technical background. I build [Grok Bots](https://grok-bot.directory/u/L0R4X) that take repeatable work off people's plates: read something messy, propose a clear next step, and act only after I approve.
 
-I go by Rey. On X I'm [@L0R4X](https://x.com/L0R4X). Three of these five bots are live and listed on the [Grok Bot Directory](https://grok-bot.directory/u/L0R4X). SOP & Logic Reviewer and Sports Predictor are not listed there yet.
+I go by Rey. On X I'm [@L0R4X](https://x.com/L0R4X). Three of these six bots are live and listed on the [Grok Bot Directory](https://grok-bot.directory/u/L0R4X). SOP & Logic Reviewer, Sports Predictor, and Food Label Auditor are not listed there yet.
 
 ## Screenshot Bot
 
@@ -43,6 +43,14 @@ A typical use: upload a commission spreadsheet or paste a refund-approval SOP. I
 Scans today's NFL, NBA, MLB, and NHL slates on demand, using live public odds and verified game data, to find liquid mainlines that beat a fair no-vig consensus price. It runs injury, situational, stale-line, and data-freshness checks, passes whenever in doubt, and labels any surfaced spot HIGH or LOW confidence.
 
 A typical use: ask "Scan tonight's NBA and NHL mainlines." It flags a book lagging behind confirmed lineup news, with exact timestamps, the devigged fair price, the edge percentage, and the four-check status, and it automatically passes on NHL games with unconfirmed starting goalies or on stale or high-vig lines. It is research only: it never places bets, never signs into sportsbook accounts, and never spends money.
+
+## Food Label Auditor
+
+[How it works](bots/food-label-auditor.md)
+
+Reads grocery ingredient lists and nutrition labels from photos or pasted text, flags synthetic dyes, refined seed oils, hidden and added sugars, and ultra-processed additives in plain English with why each matters, gives a clear `CLEAN` / `WATCH` / `AVOID — SWAP` verdict, and suggests 2–3 cleaner swaps at common US grocery stores (or the store you are in).
+
+A typical use: snap the back of a kids' snack box or an ultra-processed snack. It flags Red 40, high-fructose corn syrup, refined soybean or vegetable oil, or TBHQ in plain English, rates the product `AVOID — SWAP`, lists 2–3 real cleaner swaps at common US grocery stores such as Costco, Trader Joe's, Walmart, or Target, and gives a 1-line shelf rule to spot clean options on the shelf. It is an informational label check only: it never gives medical advice, never invents ingredients or swaps, and never buys groceries or spends money.
 
 ## How I run my bot team
 
