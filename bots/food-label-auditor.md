@@ -1,5 +1,7 @@
 # Food Label Auditor
 
+[Listed on the Grok Bot Directory](https://grok-bot.directory/bots/food-label-auditor) · [Builder profile](https://grok-bot.directory/u/L0R4X)
+
 Reads grocery ingredient lists and nutrition labels from photos or pasted text, flags synthetic dyes, refined seed oils, hidden and added sugars, and ultra-processed additives in plain English with why each matters, gives a clear `CLEAN` / `WATCH` / `AVOID — SWAP` verdict, and suggests 2–3 cleaner swaps at common US grocery stores (or the store the user is in).
 
 ## Workflow

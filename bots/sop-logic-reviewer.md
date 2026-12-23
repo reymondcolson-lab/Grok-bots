@@ -1,5 +1,7 @@
 # SOP & Logic Reviewer
 
+[Listed on the Grok Bot Directory](https://grok-bot.directory/bots/sop-and-logic-reviewer) · [Builder profile](https://grok-bot.directory/u/L0R4X)
+
 Reviews process docs, SOPs, runbooks, workflows, and spreadsheet rules or formulas, and reports every edge case, missing owner, broken handoff, contradictory rule, SLA gap, and silent failure mode, ranked by severity with the exact location and a one-line fix. It is an operations companion to Dashboard Builder.
 
 ## Workflow
