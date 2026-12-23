@@ -1,4 +1,6 @@
-# Messy-Notes-to-SOP Builder
+# Notes-to-SOP Builder
+
+[Listed on the Grok Bot Directory](https://grok-bot.directory/bots/messy-notes-to-sop-builder) · [Builder profile](https://grok-bot.directory/u/L0R4X)
 
 Upstream twin to SOP & Logic Reviewer. It turns messy meeting transcripts, voice-note dumps, Slack or email threads, rough bullet notes, or uploaded notes files (`.txt`, `.md`, `.docx`, `.pdf`) into clean, operator-ready 7-section SOPs with owners, handoffs, SLA checkpoints, exception paths, and done checklists, marking every missing fact `[TBD]` instead of guessing.
 

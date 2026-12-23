@@ -2,7 +2,7 @@
 
 I'm an operations director with a technical background. I build [Grok Bots](https://grok-bot.directory/u/L0R4X) that take repeatable work off people's plates: read something messy, propose a clear next step, and act only after I approve.
 
-I go by Rey. On X I'm [@L0R4X](https://x.com/L0R4X). Six of these eight bots are live and listed on the [Grok Bot Directory](https://grok-bot.directory/u/L0R4X). Sports Predictor and Messy-Notes-to-SOP Builder are not listed there yet.
+I go by Rey. On X I'm [@L0R4X](https://x.com/L0R4X). Seven of these eight bots are live and listed on the [Grok Bot Directory](https://grok-bot.directory/u/L0R4X). Sports Predictor is not listed there yet.
 
 ## Screenshot Bot
 
@@ -36,9 +36,9 @@ Reviews process docs, SOPs, runbooks, workflows, and spreadsheet rules or formul
 
 A typical use: upload a commission spreadsheet or paste a refund-approval SOP. It flags gapped tier rules, steps with no single owner, hardcoded values that override formula columns, short `SUM` ranges, and approvals with no fallback when a manager is out, each with the exact cell or section and a one-line fix. It never edits the original without an explicit OK, and it never invents a business rule, threshold, SLA, or owner.
 
-## Messy-Notes-to-SOP Builder
+## Notes-to-SOP Builder
 
-[How it works](bots/messy-notes-to-sop-builder.md)
+[Directory listing](https://grok-bot.directory/bots/messy-notes-to-sop-builder) · [How it works](bots/messy-notes-to-sop-builder.md)
 
 Upstream twin to SOP & Logic Reviewer. It turns messy meeting transcripts, voice-note dumps, Slack or email threads, rough bullet notes, or uploaded notes files (`.txt`, `.md`, `.docx`, `.pdf`) into clean, operator-ready 7-section SOPs with owners, handoffs, SLA checkpoints, exception paths, and done checklists, marking every missing fact `[TBD]` instead of guessing.
 
