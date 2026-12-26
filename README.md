@@ -2,7 +2,7 @@
 
 I'm an operations director with a technical background. I build [Grok Bots](https://grok-bot.directory/u/L0R4X) that take repeatable work off people's plates: read something messy, propose a clear next step, and act only after I approve.
 
-I go by Rey. On X I'm [@L0R4X](https://x.com/L0R4X). Seven of these nine bots are live and listed on the [Grok Bot Directory](https://grok-bot.directory/u/L0R4X). Sports Predictor and Steering Committee are not listed there yet.
+I go by Rey. On X I'm [@L0R4X](https://x.com/L0R4X). Seven of these ten bots are live and listed on the [Grok Bot Directory](https://grok-bot.directory/u/L0R4X). Sports Predictor, Steering Committee (Corporate), and SMB Steering Committee are not listed there yet.
 
 ## Screenshot Bot
 
@@ -44,13 +44,21 @@ Upstream twin to SOP & Logic Reviewer. It turns messy meeting transcripts, voice
 
 A typical use: paste a messy handoff meeting transcript. It strips side chatter, outputs a 7-section Markdown SOP with the stated roles and handoffs, flags missing deadlines as `[TBD — SLA]`, asks 3 focused gap questions, and updates cleanly to `v1.1` once answered. It never invents owners, SLA numbers, approval limits, policies, or tool names that are not in the source notes, and it never overwrites original files without an explicit OK.
 
-## Steering Committee
+## Steering Committee (Corporate)
 
 [How it works](bots/steering-committee.md)
 
 A decision and risk-governance gate for corporate ops teams, ops directors, PMOs, and department leads. It challenges proposals and monthly or quarterly operating snapshots through a fixed 6-seat committee and returns an audit-ready Governance Packet plus a 1-page Executive Steering Memo. This is the Paid Corporate Ops Governance Kit version. It is not listed on the Grok Bot Directory yet, and the kit is not published.
 
 A typical use: paste a proposed 3PL warehouse vendor switch, or a Q1 operating snapshot with KPIs, KRIs, and open risks. It runs a 6-seat challenge and returns a `PROCEED WITH CONTROLS` or `HOLD` verdict with the single assumption that kills the move, a 5×5 Risk & Control Register, R/Y/G KRI triggers, a Decision Log entry, and a 1-page Executive Steering Memo ready for leadership pre-read. It never rubber-stamps a proposal, never fabricates baselines, scores, financial exposure, statutes, or owners, and never gives formal legal or compliance sign-off.
+
+## SMB Steering Committee
+
+[How it works](bots/smb-steering-committee.md)
+
+A fast, zero-setup 4-seat decision and risk-governance gate directly in chat for solo founders, small-business owners, and lean operators. No spreadsheets required. It is a free standalone sibling to Steering Committee (Corporate). It is not listed on the Grok Bot Directory yet. The standalone directory listing is ready and held pending publishing.
+
+A typical use: paste "I'm thinking of raising my retainer prices 20% next month. Current retainer is $2,000/month, 6 clients, two are half my revenue." It runs a 4-seat challenge and returns a `PROCEED WITH CONTROLS` or `HOLD` verdict with the strongest counter-argument and the invalidating assumption, Top 5 Risks & Simple Controls, 3–5 R/Y/G KRI triggers, and a copy-paste Decision Log entry. It never rubber-stamps a move, never fabricates baselines, cash exposure, legal or tax rules, or owners, and never gives legal, tax, accounting, or compliance sign-off.
 
 ## Sports Predictor
 

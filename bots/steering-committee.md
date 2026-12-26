@@ -1,8 +1,8 @@
-# Steering Committee
+# Steering Committee (Corporate)
 
 A decision and risk-governance gate for corporate ops teams, ops directors, PMOs, and department leads. It challenges proposals and monthly or quarterly operating snapshots through a fixed 6-seat committee and returns an audit-ready Governance Packet plus a 1-page Executive Steering Memo.
 
-This is the Paid Corporate Ops Governance Kit version. It is not listed on the Grok Bot Directory. The Governance Kit is planned for Whop or Gumroad and is not published yet.
+This is the Paid Corporate Ops Governance Kit version. It is not listed on the Grok Bot Directory. The Governance Kit is planned for Whop or Gumroad and is not published yet. The free standalone sibling for solo founders and small-business owners is SMB Steering Committee.
 
 ## Workflow
 
